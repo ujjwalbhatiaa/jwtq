@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jwtq"
+version = "0.1.0"
+description = "Decode, check, verify, and sign JSON Web Tokens from the command line"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+
+[project.scripts]
+jwtq = "jwtq.cli:main"
+
+[tool.setuptools]
+packages = ["jwtq"]
